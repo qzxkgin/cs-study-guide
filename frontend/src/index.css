@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  background: #f5f6f8;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.graph-box {
+  width: 100%;
+  height: calc(100vh - 180px);
+  min-height: 520px;
+  background: #fff;
+  border-radius: 8px;
+}
